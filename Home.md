@@ -4,28 +4,24 @@ Python3.6不支持最新opencv的安装 \
   安装python3.10:\
 python-3.10.11-amd64 \
 pip install -i https://pypi.douban.com/simple/ pip install opencv-python==4.3.0.38\
-
 pip debug --verbose\
-pip install gensim-4.3.1-cp311-cp311-win_amd64.whl\
+pip install gensim-4.3.1-cp311-cp311-win_amd64.whl \
 下载gensim\
-https://pypi.tuna.tsinghua.edu.cn/simple/gensim/\
+https://pypi.tuna.tsinghua.edu.cn/simple/gensim/ 
 
-切换到手机热点 然后执行：: pip install opencv-python\
+切换到手机热点 然后执行：: pip install opencv-python
 
 安装PIL图像处理库：pip install Pillow-9.2.0-cp311-cp311-win_amd64.whl\
 pip install requests\
 Pip install matplotlib\
 
-在 PyCharm 中你可以运行
-import sys 
+在 PyCharm 中你可以运行\
+import sys \
 print( sys.executable )
 
 C:\path\to\python.exe -m pip install pyautogui\
-
 pip uninstall pyautogui\
-
 pyautogui\
-
 更新pyOpenSSL库：\
 python3 -m pip install --upgrade pyOpenSSL\
 
